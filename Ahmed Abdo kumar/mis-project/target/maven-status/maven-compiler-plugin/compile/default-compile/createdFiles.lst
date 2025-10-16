@@ -1,0 +1,11 @@
+rw\ac\unilak\mis_project\entity\Course.class
+rw\ac\unilak\mis_project\service\CourseService.class
+rw\ac\unilak\mis_project\controller\CourseController.class
+rw\ac\unilak\mis_project\repository\CourseRepository.class
+rw\ac\unilak\mis_project\service\CourseServiceImpl.class
+rw\ac\unilak\mis_project\controller\StudentController.class
+rw\ac\unilak\mis_project\service\StudentService.class
+rw\ac\unilak\mis_project\entity\Student.class
+rw\ac\unilak\mis_project\MisProjectApplication.class
+rw\ac\unilak\mis_project\service\StudentServiceImpl.class
+rw\ac\unilak\mis_project\repository\StudentRepository.class
